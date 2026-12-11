@@ -1,0 +1,6 @@
+{
+  "name": "Gestión de Inventario y Reportes Pyme",
+  "description": "Sistema integral para gestión de inventario, entradas y salidas de stock, alertas de reposición y reportes diarios automáticos para pequeñas empresas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
